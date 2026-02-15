@@ -1,0 +1,24 @@
+export default function Navbar() {
+    return (
+        <nav
+            className="container"
+            style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                position: "sticky",
+                top: 0,
+                background: "rgba(15,15,18,0.8)",
+                backdropFilter: "blur(10px)",
+                zIndex: 1000,
+                padding: "1rem"
+            }}
+        >
+            <h2 className="gradient-text">Paint.java</h2>
+            <div style={{ display: "flex", gap: "2rem" }}>
+                <a href="#features" style={{ color: "white", textDecoration: "none" }}>Features</a>
+                <a href="#download" style={{ color: "white", textDecoration: "none" }}>Download</a>
+            </div>
+        </nav>
+    );
+}

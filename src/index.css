@@ -1,0 +1,127 @@
+/* Global resets and smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0a0a0f;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Gradient text for headings */
+.gradient-text {
+    background: linear-gradient(90deg, #00ff99, #00bfff); /* green → blue */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Primary buttons */
+.button-primary {
+    padding: 1rem 2rem;
+    background: linear-gradient(90deg, #00ff99, #00bfff); /* green → blue */
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+.button-primary:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+/* Container for sections */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Falling letters background (optional) */
+.falling-letter {
+    position: absolute;
+    top: -2rem;
+    user-select: none;
+    pointer-events: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(120vh);
+        opacity: 0;
+    }
+}
+
+/* Feature cards */
+.feature-card {
+    background: #0f0f12;
+    padding: 2rem;
+    border-radius: 12px;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0, 255, 153, 0.2), 0 0 20px rgba(0, 191, 255, 0.2);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background: rgba(15, 15, 18, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 1rem;
+}
+
+/* Hero section */
+.hero-section {
+    padding: 6rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #00ff99, #00bfff);
+}
+
+/* Download code block */
+code {
+    display: inline-block;
+    margin-top: 0.5rem;
+    background: #18181d;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-family: "Courier New", monospace;
+    color: #00ff99;
+}
+
+/* Responsive grid for features */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Links in navbar */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #00ff99;
+}
