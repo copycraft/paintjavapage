@@ -8,16 +8,18 @@ export default function Navbar() {
                 alignItems: "center",
                 position: "sticky",
                 top: 0,
-                background: "rgba(15,15,18,0.8)",
+                background: "rgba(0,0,0,0.8)",
                 backdropFilter: "blur(10px)",
                 zIndex: 1000,
                 padding: "1rem"
             }}
         >
-            <h2 className="gradient-text">Paint.java</h2>
+            <h2 style={{ background: "linear-gradient(90deg, #00bfff, #00ff99)", WebkitBackgroundClip: "text", color: "transparent" }}>
+                Paint.java
+            </h2>
             <div style={{ display: "flex", gap: "2rem" }}>
-                <a href="#features" style={{ color: "white", textDecoration: "none" }}>Features</a>
-                <a href="#download" style={{ color: "white", textDecoration: "none" }}>Download</a>
+                <a href="#features" style={{ color: "#ffffff", textDecoration: "none" }}>Features</a>
+                <a href="#download" style={{ color: "#ffffff", textDecoration: "none" }}>Download</a>
             </div>
         </nav>
     );

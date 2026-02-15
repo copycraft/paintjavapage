@@ -8,7 +8,7 @@ export default function Features() {
 
     return (
         <section id="features" className="container" style={{ padding: "4rem 2rem" }}>
-            <h2 className="gradient-text" style={{ fontSize: "2.5rem", textAlign: "center" }}>
+            <h2 style={{ fontSize: "2.5rem", textAlign: "center", background: "linear-gradient(90deg, #00bfff, #00ff99)", WebkitBackgroundClip: "text", color: "transparent" }}>
                 Features
             </h2>
             <div
@@ -23,11 +23,12 @@ export default function Features() {
                     <div
                         key={i}
                         style={{
-                            background: "#18181d",
+                            background: "#0a0a0a",
                             padding: "2rem",
                             borderRadius: "12px",
-                            color: "#fff",
-                            width: "100%"
+                            color: "#ffffff",
+                            width: "100%",
+                            boxShadow: "0 8px 30px rgba(0,255,153,0.15)"
                         }}
                     >
                         {feature}
